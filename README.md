@@ -1,20 +1,16 @@
 # Andrew Tirpok
 
-Senior Software Engineer with 7 years of full-stack experience. Currently at SafeStreets building a suite of standalone applications — React for inside sales, Svelte and React Native for field operations — that will progressively replace the company's legacy Salesforce platform. My scope has grown beyond development into architecture review alongside the team leads.
+Senior Software Engineer at SafeStreets, building sales and field applications. I turn messy business workflows into working software.
 
-I'm continually building and refining a heavily customized AI coding-agent setup using and creating custom agents, skills, and MCP servers tuned through daily use with Claude Code and Codex. That mileage has given me strong intuitions about where current frontier models fall over: where they shortcut codebase conventions, fail to proactively communicate design decisions, or produce plausible-but-wrong solutions that look right at first glance.
+## Current work
 
-Most of my recent work involves high-volume, data-intensive applications where reliability and throughput aren't optional.
+- **Mongoose:** An autonomous code-review agent with 9,000+ reviews across 3,200+ pull requests. It replaced the commercial reviewer I benchmarked it against. I continuously evaluate its accuracy and investigate missed bugs.
+- **360-degree feedback platform:** Built with author and consultant Dr. Paul Marciano; now serving paying clients.
 
-## What I Work With
-**AI & Coding Agents:** Claude Code (daily, custom agents/skills/MCP setup), Anthropic API, Langchain, prompt engineering, agent orchestration, RAG with pgvector
-**Core:** React, TypeScript, Next.js, TanStack (Router/Query), Tailwind, Node.js
-**Backend & Infrastructure:** Hono, Redis, PostgreSQL, Supabase, Snowflake, Docker, AWS
-**Other Languages:** Python, Rust, C#, SQL
-**Architecture:** Monorepo patterns (Turborepo/pnpm), Zod schemas, CI/CD
+Before software, I ran a business with 10 locations and 110 employees. I bring that same ownership to engineering, mentor developers, and speak at UtahJS.
 
-## Contact
+**Stack:** TypeScript, React, React Native, Next.js, Node.js, PostgreSQL.
 
-Email: [atirpok3@gmail.com](mailto:atirpok3@gmail.com)
+**AI tooling:** Claude Code, Codex, custom agents, skills, and MCP servers.
 
-LinkedIn: [Andrew Tirpok](https://linkedin.com/in/andrew-tirpok)
+[LinkedIn](https://linkedin.com/in/andrew-tirpok) · [Email](mailto:atirpok3@gmail.com)
